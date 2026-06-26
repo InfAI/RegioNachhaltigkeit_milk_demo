@@ -1,7 +1,8 @@
 langchain
+langchain-openai
+langchain-ollama
 langgraph
 chainlit
 openai
 python-dotenv
-langchain-openai
-langchain-ollama
+pandas
