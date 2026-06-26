@@ -1,0 +1,189 @@
+commit 46389fd682c444ddfebe8b190e9eeb422d99fc59
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-12-04 09:30:23 +0100
+
+    Add sample assets
+
+
+commit f854fb839c29f250be23c347bb38d72f350b015b
+Author: Lorenz Buehmann <buehmann@infai.org>
+Date: 2025-11-28 15:48:20 +0100
+
+    split date context retrieval
+
+
+commit 25038754b1c73a7bfdf073ba203500387bcdb593
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-25 11:05:31 +0100
+
+    Add a faulty example and set model to a newer version
+
+
+commit 72fae283a935ef671579b8b0af16afb5ed1594af
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-25 10:50:42 +0100
+
+    Add an explanation as to why a csv does not match the endpoint.
+
+
+commit 3837b0d4206bb304711fe34b355557d4cf11bf0b
+Author: Lorenz Buehmann <buehmann@infai.org>
+Date: 2025-11-25 10:14:28 +0100
+
+    added date extraction step and request payload demo output
+
+
+commit e024cc556b99473ea64428a233978cf41902ef1c
+Author: Lorenz Buehmann <buehmann@infai.org>
+Date: 2025-11-25 08:51:58 +0100
+
+    git ignore
+
+
+commit 2ddaf70af88b587b748f8da33bef2b26589fd35f
+Author: Lorenz Buehmann <buehmann@infai.org>
+Date: 2025-11-25 08:49:53 +0100
+
+    generic agent init
+
+
+commit 1370478efa8acac1612824a9ec8345b81ec3cb49
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-23 22:09:45 +0100
+
+    Add farm lookup and analysis step
+
+
+commit 59524c286c1019d6abe8d56cac7b8c348ff66ddf
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-23 21:33:07 +0100
+
+    Fix csv classification and interrupt handling
+
+
+commit 6137ff8d2ce78e19c1c2203d7eaa3a57c8b346b1
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 15:24:19 +0100
+
+    Add env to README
+
+
+commit b0f192cd180c185143c4b402fc43010a75752adb
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 15:20:06 +0100
+
+    Update requirements and add a README
+
+
+commit 5a71af80d30dadb27ccc3a3d2d512fa06da57466
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-20 15:09:04 +0100
+
+    Add handling of interrupts
+
+
+commit 406eb2b3380a39ab08ead9869c0860ee1ab6c313
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 14:55:47 +0100
+
+    Add csv asset
+
+
+commit a5430bc73810923a04661f0ffb383ed1bbaeb6be
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-20 14:52:31 +0100
+
+    Add csv validity check
+
+
+commit 6a28ff5ecf608ce485656894b7a04ac10323eead
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-20 14:32:29 +0100
+
+    Add handling of files
+
+
+commit 2d1355d81f9f29e848e33ea128f9bd537f24b9e5
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-20 14:12:13 +0100
+
+    Add a minimal chainlit interface
+
+
+commit 02bb858fe3875816fc4d8aee27660d4e238aa028
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 13:52:59 +0100
+
+    Add more paramters to /farm spec and adjust sample response accordingly
+
+
+commit 87f346d7fdfd99a7a939fd954b5e0f155ea71dc4
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 13:40:06 +0100
+
+    Add path for GET farms
+
+
+commit f72aee83b7df19f75554284bea6ff05738a8c4e4
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 13:38:31 +0100
+
+    Make arguments mandatory
+
+
+commit b2138d6ffb90c6777abcffd5a04c696512ef2d63
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 13:38:09 +0100
+
+    Add parameter to spec
+
+
+commit ae149dc4662fce046e278596d828026ed6e78ecc
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 11:34:53 +0100
+
+    Merge remote-tracking branch 'origin/main'
+
+
+commit 97c3ecf2f55bbbf26f407d4e8dfe6652c0b93015
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 11:33:48 +0100
+
+    Add initial spec
+
+
+commit 48cdd38ac5ea3c09a992c4e5e2a38e7de23fa2df
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-20 11:33:10 +0100
+
+    Fixed typos
+
+
+commit 1de68c2282ad90bf2f9bf7e8b1843b83a63268e8
+Author: Felix Brei <felix.brei@posteo.de>
+Date: 2025-11-20 11:29:33 +0100
+
+    Fixed and changed example workflow into csv->json transformation
+
+
+commit 79473eae6a5665454e1b7185a036d520bff8172e
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 11:24:40 +0100
+
+    Fix workflow
+
+
+commit 86c37e2b36ce8b8d8743e1d624a28b5970e80a2f
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 10:49:58 +0100
+
+    More files
+
+
+commit bf41f626454f7dbe972c051f3d9fcc15f65b1c03
+Author: Norman Radtke <radtke@infai.org>
+Date: 2025-11-20 10:29:22 +0100
+
+    Initial commit
+
+

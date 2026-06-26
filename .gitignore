@@ -1,0 +1,13 @@
+.chainlit
+.files
+.venv
+venv
+__pycache__
+.vscode
+.python-version
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging

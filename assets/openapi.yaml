@@ -1,0 +1,140 @@
+openapi: 3.0.0
+info:
+  title: Agriculture Milk Production API
+  description: API for managing daily and monthly milk production data.
+  version: "1.0"
+servers:
+  - url: https://example.org
+
+paths:
+  /daily_milkproduction:
+    post:
+      summary: Add daily milk production record
+      description: Add a record of milk production for a given day.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - farm_id
+                - date
+                - liters
+                - temperature
+                - fat
+                - protein
+              properties:
+                farm_id:
+                  type: string
+                  description: Unique identifier for the farm
+                  example: "FARM123"
+                date:
+                  type: string
+                  format: date
+                  description: Production date (YYYY-MM-DD)
+                  example: "2024-06-05"
+                liters:
+                  type: number
+                  description: Amount of milk produced (liters)
+                  example: 1234.5
+                temperature:
+                  type: number
+                  description: Milk temperature in Celsius
+                  example: 4.0
+                fat:
+                  type: number
+                  description: Fat content in percentage
+                  example: 4.2
+                protein:
+                  type: number
+                  description: Protein content in percentage
+                  example: 3.5
+                somatic_cell_count:
+                  type: integer
+                  description: Somatic cell count (cells per milliliter)
+                  example: 180000
+                germ_count:
+                  type: integer
+                  description: Germ count (colony-forming units per milliliter)
+                  example: 8000
+                urea:
+                  type: number
+                  description: Urea content (mg/L)
+                  example: 24.0
+                inhibitor:
+                  type: boolean
+                  description: Presence of inhibitory substances (true/false)
+                  example: false
+      responses:
+        "201":
+          description: Daily milk production record added
+
+  /monthly_milkproduction:
+    post:
+      summary: Add monthly milk production record
+      description: Add a record of milk production for a given month.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - farm_id
+                - month
+                - liters
+              properties:
+                farm_id:
+                  type: string
+                  description: Unique identifier for the farm
+                  example: "FARM123"
+                month:
+                  type: string
+                  pattern: '^\d{4}-(0[1-9]|1[0-2])$'
+                  description: Production month (YYYY-MM)
+                  example: "2024-06"
+                liters:
+                  type: number
+                  description: Total milk produced in the month (liters)
+                  example: 30000.0
+      responses:
+        "201":
+          description: Monthly milk production record added
+
+  /farms:
+    get:
+      summary: Fetch all farms and their IDs
+      description: Returns a list of farms and their unique integer IDs, company type, and location.
+      responses:
+        "200":
+          description: List of farms
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    farm_id:
+                      type: integer
+                      format: int64
+                      description: Unique integer identifier for the farm
+                      example: 1
+                    name:
+                      type: string
+                      description: Name of the farm
+                      example: "Sonnenhof München KG"
+                    type:
+                      type: string
+                      description: Type of company
+                      example: "Kommanditgesellschaft"
+                    location:
+                      type: string
+                      description: Farm location
+                      example: "München, Bayern"
+              example:
+                - farm_id: 1
+                  name: Sonnenhof München KG
+                  type: Kommanditgesellschaft
+                  location: München, Bayern

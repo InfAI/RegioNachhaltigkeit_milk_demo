@@ -1,0 +1,12 @@
+app_name: LangGraph CSV Example
+
+llm:
+  provider: openai
+  model: gpt-4.1-mini
+  temperature: 0.0
+
+csv:
+  delimiter: ";"
+  encoding: utf-8
+
+log_level: INFO

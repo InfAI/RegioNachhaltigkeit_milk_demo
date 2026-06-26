@@ -1,0 +1,62 @@
+[
+    {
+        "farm_id": 1,
+        "name": "Sonnenhof München KG",
+        "type": "Kommanditgesellschaft",
+        "location": "München, Bayern"
+    },
+    {
+        "farm_id": 2,
+        "name": "Bio-Milchhof Hunsrück GmbH",
+        "type": "Gesellschaft mit beschränkter Haftung",
+        "location": "Simmern, Rheinland-Pfalz"
+    },
+    {
+        "farm_id": 3,
+        "name": "Frischeland eG Lüneburger Heide",
+        "type": "Eingetragene Genossenschaft",
+        "location": "Soltau, Niedersachsen"
+    },
+    {
+        "farm_id": 4,
+        "name": "Nordsee Milchwirtschaft OHG",
+        "type": "Offene Handelsgesellschaft",
+        "location": "Aurich, Niedersachsen"
+    },
+    {
+        "farm_id": 5,
+        "name": "Milchproduktion Oberland AG",
+        "type": "Aktiengesellschaft",
+        "location": "Garmisch-Partenkirchen, Bayern"
+    },
+    {
+        "farm_id": 6,
+        "name": "Schwarzwald Weidemilch KG",
+        "type": "Kommanditgesellschaft",
+        "location": "Freiburg, Baden-Württemberg"
+    },
+    {
+        "farm_id": 7,
+        "name": "Börde Bio-Milch GmbH",
+        "type": "Gesellschaft mit beschränkter Haftung",
+        "location": "Oschersleben, Sachsen-Anhalt"
+    },
+    {
+        "farm_id": 8,
+        "name": "Sächsische Landmilch eG",
+        "type": "Eingetragene Genossenschaft",
+        "location": "Großenhain, Sachsen"
+    },
+    {
+        "farm_id": 9,
+        "name": "Nordfriesland Agrar OHG",
+        "type": "Offene Handelsgesellschaft",
+        "location": "Husum, Schleswig-Holstein"
+    },
+    {
+        "farm_id": 10,
+        "name": "Bayern Milch AG",
+        "type": "Aktiengesellschaft",
+        "location": "Rosenheim, Bayern"
+    }
+]

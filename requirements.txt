@@ -1,0 +1,7 @@
+langchain
+langgraph
+chainlit
+openai
+python-dotenv
+langchain-openai
+langchain-ollama
